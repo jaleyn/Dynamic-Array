@@ -1,1 +1,1 @@
-# Dynamic-Array
+# Dynamic-ArrayThis program solves the Dynamic Array problem by maintaining n sequences and processing two types of queries: appending values or retrieving values using bitwise operations with lastAnswer. The results of type 2 queries are collected in a list and printed as the output.
